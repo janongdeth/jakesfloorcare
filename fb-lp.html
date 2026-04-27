@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Get a Free Floor Care Quote | Jake's Floor Care</title>
+<meta name="description" content="Carpet cleaning, epoxy coatings, and concrete restoration across northeast Indiana. BBB A+ rated. Answer a few quick questions and get your free quote.">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://jakesfloorcare.com/fb-lp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+:root {
+  --blue: #2a4592;
+  --blue-dark: #1d3268;
+  --blue-light: #3a5bb0;
+  --black: #0a0a0a;
+  --dark: #141414;
+  --gray-700: #444;
+  --gray-500: #777;
+  --gray-300: #b0b0b0;
+  --gray-200: #d5d5d5;
+  --gray-100: #eee;
+  --white: #fff;
+  --off-white: #f8f8f8;
+  --ff-heading: 'Sora', sans-serif;
+  --ff-body: 'Outfit', sans-serif;
+}
+
+html { scroll-behavior: smooth; }
+body {
+  font-family: var(--ff-body);
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--dark);
+  background: var(--white);
+  -webkit-font-smoothing: antialiased;
+}
+img { max-width: 100%; display: block; }
+a { color: inherit; }
+.container { max-width: 1180px; margin: 0 auto; padding: 0 24px; }
+
+/* TOP BAR */
+.topbar {
+  background: var(--black);
+  padding: 14px 0;
+  border-bottom: 1px solid rgba(255,255,255,0.06);
+}
+.topbar-inner {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 0 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.topbar-logo { display: flex; align-items: center; text-decoration: none; gap: 10px; }
+.topbar-logo img { height: 42px; width: auto; }
+.topbar-phone {
+  font-family: var(--ff-heading);
+  font-weight: 600;
+  font-size: 15px;
+  color: var(--white);
+  text-decoration: none;
+  letter-spacing: 0.5px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.topbar-phone:hover { color: var(--blue-light); }
+.topbar-phone-icon {
+  width: 18px;
+  height: 18px;
+  fill: var(--blue-light);
+}
+
+/* HERO */
+.hero {
+  position: relative;
+  background: var(--black);
+  overflow: hidden;
+  padding: 64px 0 80px;
+}
+.hero-bg {
+  position: absolute;
+  inset: 0;
+  background: url('/images/lp-hero-metallic-epoxy.webp') center/cover no-repeat;
+  opacity: 0.4;
+}
+.hero-bg::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(115deg, rgba(10,10,10,0.92) 0%, rgba(10,10,10,0.85) 45%, rgba(10,10,10,0.6) 100%),
+    linear-gradient(to top, rgba(10,10,10,0.8) 0%, transparent 50%);
+}
+.hero-inner {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: 1fr 480px;
+  gap: 64px;
+  align-items: center;
+}
+
+.hero-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  font-family: var(--ff-body);
+  font-weight: 600;
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 2.5px;
+  color: var(--blue-light);
+  margin-bottom: 22px;
+}
+.hero-eyebrow::before {
+  content: '';
+  width: 28px;
+  height: 2px;
+  background: var(--blue-light);
+}
+
+.hero h1 {
+  font-family: var(--ff-heading);
+  font-weight: 800;
+  font-size: clamp(34px, 4.6vw, 56px);
+  line-height: 1.05;
+  color: var(--white);
+  margin-bottom: 22px;
+  letter-spacing: -0.02em;
+}
+.hero h1 .accent { color: var(--blue-light); }
+
+.hero-sub {
+  font-family: var(--ff-body);
+  font-size: 18px;
+  line-height: 1.6;
+  color: var(--gray-300);
+  margin-bottom: 28px;
+  max-width: 560px;
+}
+
+.hero-trust {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 28px 36px;
+  padding-top: 24px;
+  border-top: 1px solid rgba(255,255,255,0.1);
+  margin-top: 28px;
+}
+.hero-trust-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.hero-trust-item strong {
+  font-family: var(--ff-heading);
+  font-weight: 800;
+  font-size: 28px;
+  color: var(--white);
+  line-height: 1;
+}
+.hero-trust-item span {
+  font-size: 13px;
+  color: var(--gray-300);
+  line-height: 1.3;
+  max-width: 110px;
+}
+.hero-trust-stars {
+  color: #fbbc04;
+  font-size: 16px;
+  letter-spacing: 1px;
+}
+.hero-trust-bbb {
+  height: 36px;
+  width: auto;
+}
+
+/* SURVEY CARD */
+.survey-card {
+  background: var(--white);
+  border-radius: 4px;
+  box-shadow: 0 25px 60px rgba(0,0,0,0.45), 0 0 0 1px rgba(255,255,255,0.04);
+  overflow: hidden;
+  position: relative;
+}
+.survey-header {
+  background: var(--blue);
+  padding: 22px 28px;
+  position: relative;
+}
+.survey-header::after {
+  content: '';
+  position: absolute;
+  bottom: -1px;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(to right, var(--blue-light) 0%, var(--blue) 100%);
+}
+.survey-header-eyebrow {
+  font-family: var(--ff-body);
+  font-weight: 600;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: rgba(255,255,255,0.7);
+  margin-bottom: 6px;
+}
+.survey-header-title {
+  font-family: var(--ff-heading);
+  font-weight: 700;
+  font-size: 22px;
+  color: var(--white);
+  line-height: 1.2;
+}
+.survey-body {
+  padding: 16px 16px 8px;
+}
+.survey-body iframe {
+  display: block;
+  width: 100%;
+  border: none;
+  min-height: 520px;
+}
+
+/* PROOF STRIP */
+.proof {
+  background: var(--off-white);
+  border-bottom: 1px solid var(--gray-200);
+  padding: 22px 0;
+}
+.proof-inner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 48px;
+  flex-wrap: wrap;
+}
+.proof-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--ff-body);
+  font-weight: 500;
+  font-size: 14px;
+  color: var(--gray-700);
+}
+.proof-item img { height: 28px; width: auto; }
+.proof-divider { width: 1px; height: 24px; background: var(--gray-200); }
+
+/* GALLERY */
+.gallery {
+  padding: 80px 0 90px;
+  background: var(--white);
+}
+.gallery-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 32px;
+  margin-bottom: 40px;
+}
+.gallery-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  font-family: var(--ff-body);
+  font-weight: 600;
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 2.5px;
+  color: var(--blue);
+  margin-bottom: 14px;
+}
+.gallery-eyebrow::before {
+  content: '';
+  width: 28px;
+  height: 2px;
+  background: var(--blue);
+}
+.gallery h2 {
+  font-family: var(--ff-heading);
+  font-weight: 700;
+  font-size: clamp(28px, 3.4vw, 42px);
+  line-height: 1.1;
+  color: var(--black);
+  letter-spacing: -0.01em;
+  max-width: 620px;
+}
+.gallery-meta {
+  font-size: 14px;
+  color: var(--gray-500);
+  font-weight: 500;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 4px;
+}
+.gallery-tile {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 1/1;
+  background: var(--gray-100);
+}
+.gallery-tile img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+  -webkit-touch-callout: none;
+  user-select: none;
+}
+.gallery-tile:hover img { transform: scale(1.05); }
+.gallery-tile.tall { aspect-ratio: auto; grid-row: span 2; }
+
+/* FOOTER */
+.site-footer {
+  background: var(--black);
+  padding: 28px 0;
+  text-align: center;
+}
+.site-footer p {
+  font-size: 13px;
+  color: var(--gray-500);
+}
+.site-footer a {
+  color: var(--gray-300);
+  text-decoration: none;
+  margin: 0 8px;
+}
+.site-footer a:hover { color: var(--white); }
+
+/* RESPONSIVE */
+@media (max-width: 960px) {
+  .hero-inner { grid-template-columns: 1fr; gap: 40px; }
+  .survey-card { max-width: 560px; margin: 0 auto; width: 100%; }
+}
+
+@media (max-width: 768px) {
+  .hero { padding: 40px 0 56px; }
+  .hero h1 { font-size: 34px; }
+  .hero-sub { font-size: 16px; }
+  .hero-trust { gap: 20px; }
+  .hero-trust-item strong { font-size: 22px; }
+  .topbar-phone span:not(.topbar-phone-num) { display: none; }
+  .proof-inner { gap: 22px; }
+  .proof-divider { display: none; }
+  .survey-header-title { font-size: 19px; }
+  .survey-body iframe { min-height: 600px; }
+  .gallery { padding: 56px 0 64px; }
+  .gallery-head { flex-direction: column; align-items: flex-start; gap: 12px; margin-bottom: 28px; }
+  .gallery-grid { grid-template-columns: repeat(2, 1fr); }
+  .gallery-tile.tall { aspect-ratio: 1/1; grid-row: auto; }
+}
+
+@media (max-width: 480px) {
+  .topbar-logo img { height: 36px; }
+  .hero-trust-item span { font-size: 12px; }
+}
+</style>
+
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1614993289805530');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1614993289805530&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+</head>
+<body>
+
+<!-- TOP BAR -->
+<div class="topbar">
+  <div class="topbar-inner">
+    <a href="/" class="topbar-logo"><img src="/images/logo-transparent.png" alt="Jake's Floor Care"></a>
+    <a href="tel:+12603431775" class="topbar-phone">
+      <svg class="topbar-phone-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M20 15.5c-1.25 0-2.45-.2-3.57-.57a1 1 0 00-1.02.24l-2.2 2.2a15.07 15.07 0 01-6.59-6.58l2.2-2.21a1 1 0 00.25-1.02A11.36 11.36 0 018.5 4a1 1 0 00-1-1H4a1 1 0 00-1 1c0 9.39 7.61 17 17 17a1 1 0 001-1v-3.5a1 1 0 00-1-1z"/></svg>
+      <span class="topbar-phone-num">(260) 343-1775</span>
+    </a>
+  </div>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="container">
+    <div class="hero-inner">
+
+      <div class="hero-text">
+        <div class="hero-eyebrow">Serving Northeast Indiana</div>
+        <h1>Floors Worth <span class="accent">Showing Off.</span></h1>
+        <p class="hero-sub">Carpet cleaning, epoxy coatings, and concrete restoration done right the first time. Tell us about your project and get a free quote in minutes.</p>
+
+        <div class="hero-trust">
+          <div class="hero-trust-item">
+            <img src="/images/bbb-badge.svg" alt="BBB A+ Rated" class="hero-trust-bbb">
+            <span>BBB A+ Accredited</span>
+          </div>
+          <div class="hero-trust-item">
+            <strong>500+</strong>
+            <span>Floors completed</span>
+          </div>
+          <div class="hero-trust-item">
+            <strong>10+</strong>
+            <span>Years on the job</span>
+          </div>
+          <div class="hero-trust-item">
+            <div class="hero-trust-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <span>5-Star reviewed</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="survey-card">
+        <div class="survey-header">
+          <div class="survey-header-eyebrow">Free Quote &middot; Takes 60 Seconds</div>
+          <div class="survey-header-title">Tell us about your floors</div>
+        </div>
+        <div class="survey-body">
+          <iframe src="https://go.otterclick.com/widget/survey/lEnwiKtozkHLI8jTIlBA" style="border:none;width:100%;" scrolling="no" id="lEnwiKtozkHLI8jTIlBA" title="survey"></iframe>
+          <script src="https://go.otterclick.com/js/form_embed.js"></script>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- PROOF STRIP -->
+<div class="proof">
+  <div class="container">
+    <div class="proof-inner">
+      <div class="proof-item">
+        <img src="/images/bbb-logo.svg" alt="BBB A+">
+      </div>
+      <div class="proof-divider"></div>
+      <div class="proof-item">
+        <img src="/images/google-icon.svg" alt="Google" style="height:20px">
+        <span>5-Star Google Reviews</span>
+      </div>
+      <div class="proof-divider"></div>
+      <div class="proof-item">Family-owned in Wolcottville, IN</div>
+      <div class="proof-divider"></div>
+      <div class="proof-item">Fully insured</div>
+    </div>
+  </div>
+</div>
+
+<!-- GALLERY -->
+<section class="gallery">
+  <div class="container">
+    <div class="gallery-head">
+      <div>
+        <div class="gallery-eyebrow">Recent Work</div>
+        <h2>Real floors. Real homes and shops across NE Indiana.</h2>
+      </div>
+      <div class="gallery-meta">A few favorites</div>
+    </div>
+    <div class="gallery-grid">
+      <div class="gallery-tile"><img src="/images/gallery-blue-marble-metallic.webp" alt="Blue and white marbled metallic epoxy garage" loading="lazy"></div>
+      <div class="gallery-tile"><img src="/images/gallery-chevy-emblem-epoxy.webp" alt="Garage floor with custom Chevy bowtie emblem inlay" loading="lazy"></div>
+      <div class="gallery-tile"><img src="/images/gallery-commercial-warehouse-epoxy.webp" alt="Commercial warehouse with high-gloss gray epoxy floor" loading="lazy"></div>
+      <div class="gallery-tile"><img src="/images/gallery-copper-marble-metallic.webp" alt="Copper and silver marbled metallic epoxy floor" loading="lazy"></div>
+      <div class="gallery-tile"><img src="/images/gallery-orange-flake-room.webp" alt="Orange black and white flake epoxy floor" loading="lazy"></div>
+      <div class="gallery-tile"><img src="/images/gallery-silver-metallic-basement.webp" alt="Silver metallic epoxy basement floor" loading="lazy"></div>
+      <div class="gallery-tile"><img src="/images/gallery-gray-flake-garage.webp" alt="Light gray flake epoxy two-car garage" loading="lazy"></div>
+      <div class="gallery-tile"><img src="/images/gallery-dark-metallic-room.webp" alt="Dark gray metallic epoxy in finished room" loading="lazy"></div>
+      <div class="gallery-tile"><img src="/images/gallery-tan-flake-room.webp" alt="Tan and beige flake epoxy floor" loading="lazy"></div>
+      <div class="gallery-tile"><img src="/images/gallery-flake-detail-dark.webp" alt="Close-up of dark flake epoxy texture" loading="lazy"></div>
+      <div class="gallery-tile"><img src="/images/gallery-flake-detail-gray.webp" alt="Close-up of gray flake epoxy texture" loading="lazy"></div>
+      <div class="gallery-tile"><img src="/images/gallery-jakes-team.webp" alt="Jake's Floor Care team with their dog" loading="lazy"></div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="container">
+    <p>&copy; 2026 Jake's Floor Care. All rights reserved. <a href="/privacy">Privacy</a> <a href="/terms">Terms</a></p>
+  </div>
+</footer>
+
+</body>
+</html>
