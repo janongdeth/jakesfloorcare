@@ -42,7 +42,7 @@ Every page on the site looks and feels like one cohesive brand, ranks well for l
 ## Context
 
 - **Client:** Jake Lazzarino, Jake's Floor Care, Wolcottville IN
-- **Phone:** (260) 343-1775
+- **Phone:** (260) 544-2317
 - **Address:** 11511 E 1150 N-57, Wolcottville, IN 46795
 - **Hours:** Mon–Sat 7am–7pm, Sunday closed
 - **Business type:** Carpet cleaning, epoxy flooring, concrete coatings, tile work
