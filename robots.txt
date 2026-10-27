@@ -1,10 +1,4 @@
 User-agent: *
 Allow: /
-Disallow: /fb-lp
-Disallow: /lp
-Disallow: /thank-you
-Disallow: /get-your-discount
-Disallow: /marketing-form
-Disallow: /review
 
 Sitemap: https://www.jakesfloorcare.com/sitemap.xml
