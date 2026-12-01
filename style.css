@@ -1,5 +1,5 @@
 /* ========================================
-   JAKE'S FLOOR CARE — SHARED DESIGN SYSTEM
+   JAKE'S FLOOR CARE: SHARED DESIGN SYSTEM
    Source: homepage inline styles (index.html)
    ======================================== */
 *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
@@ -21,6 +21,8 @@
   --ff-heading: 'Sora', sans-serif;
   --ff-body: 'Outfit', sans-serif;
   --header-h: 70px;
+  --prose-w: 760px;
+  --rule: 1px solid var(--gray-200);
 }
 
 html { scroll-behavior: smooth; overflow-x: hidden; }
@@ -299,4 +301,81 @@ section { padding: 100px 0; }
   .footer-grid { grid-template-columns: 1fr; gap: 24px; }
   .footer-bottom { flex-direction: column; gap: 6px; text-align: center; }
   .footer-bottom a { margin: 0 8px; }
+}
+
+/* ===================== LONG-FORM COPY (service detail, guides) ===================== */
+.prose { max-width: var(--prose-w); }
+.prose h2 {
+  font-family: var(--ff-heading); font-weight: 700; font-size: 28px;
+  line-height: 1.2; color: var(--black); margin: 48px 0 16px;
+}
+.prose h2:first-child { margin-top: 0; }
+.prose h3 {
+  font-family: var(--ff-heading); font-weight: 600; font-size: 19px;
+  color: var(--black); margin: 32px 0 10px;
+}
+.prose p, .prose li { color: var(--gray-600); line-height: 1.75; }
+.prose p { margin-bottom: 16px; }
+.prose ul, .prose ol { margin: 0 0 20px 22px; }
+.prose li { margin-bottom: 8px; }
+.prose a { color: var(--blue); font-weight: 600; text-decoration: none; }
+.prose a:hover { color: var(--blue-dark); text-decoration: underline; }
+.prose strong { color: var(--dark); }
+.prose blockquote {
+  border-left: 3px solid var(--blue); padding: 4px 0 4px 20px; margin: 24px 0;
+  font-size: 17px; color: var(--dark);
+}
+.prose blockquote cite { display: block; margin-top: 8px; font-style: normal; font-size: 14px; color: var(--gray-400); }
+.detail-section { border-top: var(--rule); }
+.guide-meta { font-size: 14px; color: var(--gray-400); margin-bottom: 32px; }
+.guide-toc { border-top: var(--rule); border-bottom: var(--rule); padding: 20px 0; margin-bottom: 40px; }
+.guide-toc-label {
+  font-family: var(--ff-body); font-weight: 600; font-size: 12px; text-transform: uppercase;
+  letter-spacing: 2px; color: var(--blue); margin-bottom: 10px;
+}
+.guide-toc ol { margin: 0 0 0 20px; }
+.guide-toc li { margin-bottom: 4px; line-height: 1.5; }
+
+/* ===================== FAQ ===================== */
+.faq-section { background: var(--off-white); border-top: var(--rule); }
+.faq-list { max-width: var(--prose-w); margin-top: 40px; border-top: var(--rule); }
+.faq-item { border-bottom: var(--rule); }
+.faq-item summary {
+  list-style: none; cursor: pointer; padding: 22px 40px 22px 0; position: relative;
+  font-family: var(--ff-heading); font-weight: 600; font-size: 18px; color: var(--black);
+  -webkit-tap-highlight-color: transparent;
+}
+.faq-item summary::-webkit-details-marker { display: none; }
+.faq-item summary::after {
+  content: "+"; position: absolute; right: 4px; top: 18px;
+  font-size: 24px; font-weight: 400; color: var(--blue);
+}
+.faq-item[open] summary::after { content: "2"; }
+.faq-answer { padding: 0 0 22px; }
+.faq-answer p { color: var(--gray-600); line-height: 1.75; margin-bottom: 12px; }
+.faq-answer a { color: var(--blue); font-weight: 600; text-decoration: none; }
+.guide-callout { max-width: var(--prose-w); margin-top: 32px; font-size: 16px; color: var(--gray-600); }
+.guide-callout a { color: var(--blue); font-weight: 600; text-decoration: none; }
+
+/* ===================== GUIDES HUB ===================== */
+.guide-list { border-top: var(--rule); max-width: 900px; }
+.guide-row { border-bottom: var(--rule); }
+.guide-row a {
+  display: grid; grid-template-columns: 1fr auto; gap: 24px; align-items: center;
+  padding: 32px 0; text-decoration: none; -webkit-tap-highlight-color: transparent;
+}
+.guide-row-label {
+  font-family: var(--ff-body); font-weight: 600; font-size: 11px; text-transform: uppercase;
+  letter-spacing: 2px; color: var(--blue); margin-bottom: 6px;
+}
+.guide-row-title { font-family: var(--ff-heading); font-weight: 700; font-size: 24px; line-height: 1.2; color: var(--black); margin-bottom: 8px; }
+.guide-row-desc { color: var(--gray-600); line-height: 1.65; }
+.guide-row-go { font-family: var(--ff-heading); font-weight: 600; font-size: 14px; color: var(--blue); white-space: nowrap; }
+.guide-row a:hover .guide-row-title { color: var(--blue); }
+
+@media (max-width: 768px) {
+  .prose h2 { font-size: 24px; margin-top: 40px; }
+  .faq-item summary { font-size: 17px; }
+  .guide-row a { grid-template-columns: 1fr; gap: 12px; padding: 24px 0; }
+  .guide-row-title { font-size: 20px; }
 }
