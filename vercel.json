@@ -5,11 +5,180 @@
     {
       "source": "/(.*)",
       "headers": [
-        { "key": "X-Content-Type-Options", "value": "nosniff" },
-        { "key": "X-Frame-Options", "value": "SAMEORIGIN" },
-        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
-        { "key": "Permissions-Policy", "value": "camera=(), microphone=(), geolocation=()" }
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "SAMEORIGIN"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(), geolocation=()"
+        }
       ]
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/carpet-cleaning",
+      "destination": "/services/carpet-cleaning",
+      "permanent": true
+    },
+    {
+      "source": "/commercial-flooring",
+      "destination": "/services/commercial-flooring",
+      "permanent": true
+    },
+    {
+      "source": "/concrete-coatings",
+      "destination": "/services/concrete-coatings",
+      "permanent": true
+    },
+    {
+      "source": "/decorative-concrete",
+      "destination": "/services/decorative-concrete",
+      "permanent": true
+    },
+    {
+      "source": "/epoxy-flooring",
+      "destination": "/services/epoxy-flooring",
+      "permanent": true
+    },
+    {
+      "source": "/floor-waxing",
+      "destination": "/services/floor-waxing",
+      "permanent": true
+    },
+    {
+      "source": "/industrial-flooring",
+      "destination": "/services/industrial-flooring",
+      "permanent": true
+    },
+    {
+      "source": "/metallic-and-marble-epoxy",
+      "destination": "/services/metallic-and-marble-epoxy",
+      "permanent": true
+    },
+    {
+      "source": "/tile-and-grout-cleaning",
+      "destination": "/services/tile-and-grout-cleaning",
+      "permanent": true
+    },
+    {
+      "source": "/tile-resurfacing",
+      "destination": "/services/tile-resurfacing",
+      "permanent": true
+    },
+    {
+      "source": "/upholstery-cleaning",
+      "destination": "/services/upholstery-cleaning",
+      "permanent": true
+    },
+    {
+      "source": "/angola-in",
+      "destination": "/service-areas/angola",
+      "permanent": true
+    },
+    {
+      "source": "/auburn-in",
+      "destination": "/service-areas/auburn",
+      "permanent": true
+    },
+    {
+      "source": "/columbia-city-in",
+      "destination": "/service-areas/columbia-city",
+      "permanent": true
+    },
+    {
+      "source": "/decatur-in",
+      "destination": "/service-areas/decatur",
+      "permanent": true
+    },
+    {
+      "source": "/fort-wayne-in",
+      "destination": "/service-areas/fort-wayne",
+      "permanent": true
+    },
+    {
+      "source": "/goshen-in",
+      "destination": "/service-areas/goshen",
+      "permanent": true
+    },
+    {
+      "source": "/huntington-in",
+      "destination": "/service-areas/huntington",
+      "permanent": true
+    },
+    {
+      "source": "/kendallville-in",
+      "destination": "/service-areas/kendallville",
+      "permanent": true
+    },
+    {
+      "source": "/warsaw-in",
+      "destination": "/service-areas/warsaw",
+      "permanent": true
+    },
+    {
+      "source": "/wolcottville-in",
+      "destination": "/service-areas/wolcottville",
+      "permanent": true
+    },
+    {
+      "source": "/floor-coatings",
+      "destination": "/services/epoxy-flooring",
+      "permanent": true
+    },
+    {
+      "source": "/garage-floor-coatings",
+      "destination": "/services/epoxy-flooring",
+      "permanent": true
+    },
+    {
+      "source": "/epoxy",
+      "destination": "/services/epoxy-flooring",
+      "permanent": true
+    },
+    {
+      "source": "/gallery",
+      "destination": "/reviews",
+      "permanent": true
+    },
+    {
+      "source": "/about-us",
+      "destination": "/about",
+      "permanent": true
+    },
+    {
+      "source": "/contact-us",
+      "destination": "/contact",
+      "permanent": true
+    },
+    {
+      "source": "/blog",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/post/expert-upholstery-cleaning-service-in-kendallville-in",
+      "destination": "/services/upholstery-cleaning",
+      "permanent": true
+    },
+    {
+      "source": "/post/best-commercial-carpet-cleaner-in-kendallville-in",
+      "destination": "/services/carpet-cleaning",
+      "permanent": true
+    },
+    {
+      "source": "/post/:slug*",
+      "destination": "/service-areas/kendallville",
+      "permanent": true
     }
   ]
 }
