@@ -24,5 +24,11 @@ Guides live at /guides/<slug> as static HTML. One guide per run.
 - No em dashes or en dashes. No AI filler: delve, elevate, seamless, unlock, game-changer, peace of mind, "in today's world", "whether you're X or Y", "it's not just X, it's Y", stacks of three-item lists.
 - Run the clean-user-facing-text skill on the body before publishing.
 
+## Copy check (required before publishing)
+1. Load the copywriter skill (~/.claude/skills/copywriter/SKILL.md) and use the brand file `brands/jakesfloorcare.md` for facts, Not usable and voice. It has the verified NRMCA and Michigan Concrete Association quotes; anything not in it needs its page opened first.
+2. Save the body as markdown and run `node ~/.claude/skills/copywriter/scripts/copy-check.mjs <draft.md> --channel seo-article --brand ~/.claude/skills/copywriter/brands/jakesfloorcare.md --no-split`. Zero must-fix.
+3. Run `node ~/.claude/skills/copywriter/scripts/copy-revise.mjs <draft.md> --library <each existing guide as .md>`. Add at least one source or figure the site does not already carry, and do not reuse another guide's sentences (the road salt explanation already lives in two guides; link to it instead).
+4. No tidy moral at the end of a section ("That is how it should go."), no "nobody tells you" headings, a named source about once per section, not every paragraph.
+
 ## QC before deploy
 Every JSON-LD block parses. No dashes. Every internal link resolves to a file. The page returns 200 live after deploy. Ping IndexNow (key 9112df910d594832af58a55eee86c35d).
